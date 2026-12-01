@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yifei Lu</title>
+<meta name="description" content="Yifei Lu: undergraduate at Tsinghua University working in computational and theoretical neuroscience.">
+<style>
+  :root {
+    --ink: #1f2328;
+    --muted: #5b6370;
+    --line: #e3e6ea;
+    --accent: #8a1c2b;
+    --bg: #ffffff;
+    --soft: #f6f7f9;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Source Sans 3", "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--bg);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.top {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255,255,255,0.95);
+    border-bottom: 1px solid var(--line);
+  }
+  header.top .bar {
+    max-width: 900px; margin: 0 auto; padding: 12px 24px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  header.top .name { font-weight: 600; color: var(--ink); white-space: nowrap; margin-right: 12px; }
+  header.top nav { white-space: nowrap; }
+  header.top nav a { margin-left: 22px; color: var(--muted); font-size: 15px; }
+  header.top nav a:hover { color: var(--accent); text-decoration: none; }
+  main { max-width: 900px; margin: 0 auto; padding: 0 24px 64px; }
+  section { padding-top: 48px; }
+  h1 { font-size: 34px; margin: 0 0 4px; font-weight: 600; letter-spacing: -0.01em; }
+  h2 {
+    font-size: 22px; font-weight: 600; margin: 0 0 18px;
+    padding-bottom: 6px; border-bottom: 1px solid var(--line);
+  }
+  h3 { font-size: 18px; margin: 0 0 6px; font-weight: 600; }
+  .intro { display: flex; gap: 36px; align-items: flex-start; padding-top: 48px; }
+  .intro img.photo {
+    width: 210px; height: 210px; object-fit: cover; border-radius: 50%;
+    flex-shrink: 0; border: 1px solid var(--line);
+  }
+  .role { color: var(--muted); margin: 0 0 14px; }
+  .links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .links a {
+    display: inline-block; padding: 5px 14px; border: 1px solid var(--line);
+    border-radius: 999px; font-size: 15px; color: var(--ink); background: var(--soft);
+  }
+  .links a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+  .interests { color: var(--muted); font-size: 15.5px; margin-top: 10px; }
+  .project { margin-bottom: 34px; }
+  .project .meta { color: var(--muted); font-size: 15px; margin-bottom: 8px; }
+  .tag {
+    display: inline-block; font-size: 12.5px; font-weight: 600; letter-spacing: 0.03em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 4px;
+  }
+  figure { margin: 16px 0 0; }
+  figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+  figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.5; }
+  ul.qs { padding-left: 20px; margin: 0; }
+  ul.qs li { margin-bottom: 10px; }
+  h3.sub { margin-top: 18px; }
+  ul.groups { list-style: none; padding-left: 0; margin: 0; }
+  ul.groups li { margin-bottom: 14px; }
+  .pub { padding-left: 0; list-style: none; margin: 0; }
+  .pub li { margin-bottom: 12px; }
+  .pub .title { font-weight: 600; }
+  .small { font-size: 15px; color: var(--muted); }
+  footer {
+    max-width: 900px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+  @media (max-width: 680px) {
+    .intro { flex-direction: column; align-items: center; text-align: left; gap: 20px; }
+    .intro img.photo { width: 170px; height: 170px; }
+    header.top .bar { padding: 10px 16px; flex-wrap: wrap; row-gap: 2px; }
+    header.top nav { width: 100%; }
+    header.top nav a { margin-left: 0; margin-right: 16px; font-size: 14px; }
+    h1 { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="name" href="#">Yifei Lu</a>
+    <nav>
+      <a href="#interests">Interests</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#personal">Personal</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="intro" id="about">
+    <img class="photo" src="assets/photo_denim.jpg" alt="Portrait of Yifei Lu">
+    <div>
+      <h1>Yifei Lu</h1>
+      <p class="role">Undergraduate, Basic Science Program (Mathematics and Physics), Tsinghua University</p>
+      <p>I have long been curious about the mind. We know far more about the physical world than about
+        the minds that come to know it, and that has always struck me as strange. For years I set the
+        curiosity aside, assuming neuroscience was mostly experimental, and went into physics instead.
+        When the physics I explored did not touch what I most wanted to understand, I started asking what
+        research was for, and those questions led me back to the mind. A lecture then showed me that
+        physics, mathematics and artificial neural networks could come together to study the brain, and I
+        have been working on it since, first at Tsinghua and now also at MIT.</p>
+      <p>The question I keep returning to is simple to state: how do the shapes and connections of neurons
+        decide what a circuit computes, and how do those computations add up to a mind? Connectomes,
+        synapse-level maps of the brain's wiring, make it newly concrete. For now I pursue it in a small
+        corner of the fly brain. I am applying to PhD programs for Fall 2027.</p>
+      <div class="links">
+        <a href="mailto:yifei371@mit.edu">yifei371@mit.edu</a>
+        <a href="https://doi.org/10.64898/2026.09.17.752514">Preprint (bioRxiv)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="interests">
+    <h2>Research Interests</h2>
+    <p>Connectomics, computational and theoretical neuroscience, perception, memory, and higher cognition.
+      My goals run on three time scales:</p>
+    <ul class="qs">
+      <li><strong>Mechanisms and principles.</strong> Use connectomes to uncover the mechanisms of diverse
+        circuits, and build theory for the general principles behind them, including how a neuron's
+        structure constrains what it can compute.</li>
+      <li><strong>A general method.</strong> Circuits are still worked out one at a time, by routes that rarely
+        transfer. I want to develop a general, partly automated method that turns wiring and a few
+        well-chosen recordings into circuit mechanisms that experiments can test.</li>
+      <li><strong>Higher cognition.</strong> In the long term, use this method to understand higher cognition,
+        such as memory, language and consciousness.</li>
+    </ul>
+  </section>
+
+  <section id="research">
+    <h2>Research Experience</h2>
+    <ul class="groups">
+      <li><strong>Tomaso Poggio Group</strong>, Massachusetts Institute of Technology<br>
+        <span class="small">Undergraduate Researcher &middot; Jul 2026&ndash;present</span></li>
+      <li><strong>Yuanyuan Mi Group</strong>, Tsinghua University, in collaboration with the Chenguang Zheng Group, Tianjin University<br>
+        <span class="small">Undergraduate Researcher &middot; Jun 2025&ndash;present</span></li>
+      <li><strong>Xiongfeng Ma Group</strong>, Institute for Interdisciplinary Information Sciences, Tsinghua University<br>
+        <span class="small">Undergraduate Researcher &middot; Mar 2024&ndash;May 2025</span></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul class="pub">
+      <li>
+        <span class="title">Connectome-based biophysical modeling of a figure-ground discrimination circuit.</span><br>
+        Liu Ziyin*, <strong>Yifei Lu</strong>*, Alexander Borst, Sven Dorkenwald, Tomaso Poggio.
+        <em>bioRxiv</em> (2026).
+        <a href="https://doi.org/10.64898/2026.09.17.752514">doi:10.64898/2026.09.17.752514</a><br>
+        <span class="small">*Equal contribution.</span>
+      
+        <figure>
+        <img src="assets/fig1_preprint.png" alt="Figure-ground stimulus, connectome rendering of T4a, CT1 and vCH, synapses between a T4a terminal and vCH, and the multicompartment model">
+        <figcaption><strong>a</strong>, figure&ndash;ground stimulus; <strong>b</strong>, three T4a cells
+          from the connectome, contacting CT1 on their dendrites and vCH on their axon terminals;
+          <strong>c</strong>, synapses between one T4a terminal and vCH; <strong>d</strong>, the
+          multicompartment model. From Figure 1 of Liu*, Lu* et al. (2026), bioRxiv, CC-BY 4.0.</figcaption>
+      </figure>
+      </li>
+    </ul>
+  </section>
+
+  <section id="personal">
+    <h2>Personal</h2>
+    <p>I captain the Xinya College women's soccer team. Many of our players had never played before
+      joining, and together we reached the team's first university-wide quarterfinal; I am still learning
+      the game myself. I also serve as vice president of the college's Science and Technology Association,
+      where I help organize research competitions and talk with younger students about what research
+      involves. Otherwise, I play a little piano and lose time to tricky puzzle games.</p>
+  </section>
+
+</main>
+
+<footer>
+  Yifei Lu &middot; Last updated December 2026
+</footer>
+
+</body>
+</html>
